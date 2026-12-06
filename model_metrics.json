@@ -1,0 +1,97 @@
+{
+  "best_model": "Gradient Boosting (Tuned)",
+  "dataset_rows": 12205,
+  "purchase_rate_pct": 15.63,
+  "models": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8513,
+      "Precision": 0.5164,
+      "Recall": 0.7853,
+      "F1 Score": 0.6231,
+      "ROC-AUC": 0.9109,
+      "Confusion Matrix": [
+        [
+          1778,
+          281
+        ],
+        [
+          82,
+          300
+        ]
+      ]
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.8619,
+      "Precision": 0.5405,
+      "Recall": 0.7853,
+      "F1 Score": 0.6403,
+      "ROC-AUC": 0.889,
+      "Confusion Matrix": [
+        [
+          1804,
+          255
+        ],
+        [
+          82,
+          300
+        ]
+      ]
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8898,
+      "Precision": 0.6264,
+      "Recall": 0.733,
+      "F1 Score": 0.6755,
+      "ROC-AUC": 0.9283,
+      "Confusion Matrix": [
+        [
+          1892,
+          167
+        ],
+        [
+          102,
+          280
+        ]
+      ]
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.9025,
+      "Precision": 0.7195,
+      "Recall": 0.6178,
+      "F1 Score": 0.6648,
+      "ROC-AUC": 0.9369,
+      "Confusion Matrix": [
+        [
+          1967,
+          92
+        ],
+        [
+          146,
+          236
+        ]
+      ]
+    },
+    {
+      "Model": "Gradient Boosting (Tuned)",
+      "Accuracy": 0.905,
+      "Precision": 0.7287,
+      "Recall": 0.6257,
+      "F1 Score": 0.6732,
+      "ROC-AUC": 0.9371,
+      "Confusion Matrix": [
+        [
+          1970,
+          89
+        ],
+        [
+          143,
+          239
+        ]
+      ]
+    }
+  ]
+}
